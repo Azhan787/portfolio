@@ -1,0 +1,1122 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Muhammad Azhan — Full Stack Developer | Portfolio</title>
+  <meta name="description"
+    content="Muhammad Azhan is a Full Stack Developer building beautiful digital experiences with React, Next.js, Node.js, and modern web technologies." />
+  <meta name="keywords"
+    content="Muhammad Azhan, Full Stack Developer, React, Next.js, Node.js, Portfolio, Web Developer" />
+  <meta name="author" content="Muhammad Azhan" />
+  <meta property="og:title" content="Muhammad Azhan — Full Stack Developer" />
+  <meta property="og:description" content="Building Beautiful Digital Experiences" />
+  <meta property="og:type" content="website" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+  <link rel="stylesheet" href="css/app.css" />
+</head>
+
+<body>
+  <!-- ============ LOADING SCREEN ============ -->
+  <div id="loader" class="loader">
+    <div class="loader-content">
+      <div class="loader-logo">
+        <span class="loader-letter" style="--i:0">Muhammad</span>
+        <span class="loader-letter" style="--i:1">Azhan</span>
+      </div>
+      <div class="loader-bar">
+        <div class="loader-bar-fill"></div>
+      </div>
+      <p class="loader-text">Loading Experience...</p>
+    </div>
+  </div>
+  <!-- ============ CUSTOM CURSOR ============ -->
+  <div class="cursor-dot" id="cursorDot"></div>
+  <div class="cursor-ring" id="cursorRing"></div>
+  <!-- ============ SCROLL PROGRESS ============ -->
+  <div class="scroll-progress" id="scrollProgress"></div>
+  <!-- ============ NOISE OVERLAY ============ -->
+  <div class="noise-overlay"></div>
+  <!-- ============ PARTICLE CANVAS ============ -->
+  <canvas id="particleCanvas"></canvas>
+  <!-- ============ NAVIGATION ============ -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#hero" class="nav-logo magnetic-btn">
+        <span class="logo-text">MUHAMMAD<span class="logo-accent">AZHAN</span></span>
+      </a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#hero" class="nav-link active" data-section="hero">Home</a></li>
+        <li><a href="#about" class="nav-link" data-section="about">About</a></li>
+        <li><a href="#skills" class="nav-link" data-section="skills">Skills</a></li>
+        <li><a href="#projects" class="nav-link" data-section="projects">Projects</a></li>
+        <li><a href="#experience" class="nav-link" data-section="experience">Experience</a></li>
+        <li><a href="#services" class="nav-link" data-section="services">Services</a></li>
+        <li><a href="#contact" class="nav-link" data-section="contact">Contact</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button class="theme-toggle magnetic-btn" id="themeToggle" aria-label="Toggle theme">
+          <i class="fas fa-moon"></i>
+        </button>
+        <button class="music-toggle magnetic-btn" id="musicToggle" aria-label="Toggle music">
+          <i class="fas fa-volume-xmark"></i>
+        </button>
+        <button class="nav-menu-btn magnetic-btn" id="menuBtn" aria-label="Toggle menu">
+          <span class="hamburger">
+            <span></span><span></span><span></span>
+          </span>
+        </button>
+      </div>
+    </div>
+  </nav>
+  <!-- ============ MOBILE MENU ============ -->
+  <div class="mobile-menu" id="mobileMenu">
+    <div class="mobile-menu-bg"></div>
+    <ul class="mobile-menu-links">
+      <li><a href="#hero" class="mobile-link">Home</a></li>
+      <li><a href="#about" class="mobile-link">About</a></li>
+      <li><a href="#skills" class="mobile-link">Skills</a></li>
+      <li><a href="#projects" class="mobile-link">Projects</a></li>
+      <li><a href="#experience" class="mobile-link">Experience</a></li>
+      <li><a href="#services" class="mobile-link">Services</a></li>
+      <li><a href="#contact" class="mobile-link">Contact</a></li>
+    </ul>
+  </div>
+  <!-- ============ MAIN CONTENT ============ -->
+  <main>
+    <!-- ======== HERO SECTION ======== -->
+    <section id="hero" class="hero-section">
+      <div class="hero-bg-gradient"></div>
+      <div class="hero-grid-lines"></div>
+      <div class="hero-glow hero-glow-1"></div>
+      <div class="hero-glow hero-glow-2"></div>
+      <div class="hero-content">
+        <div class="hero-badge reveal-up">
+          <span class="badge-dot"></span>
+          <span>Available for freelance work</span>
+        </div>
+        <h1 class="hero-title">
+          <span class="hero-line reveal-up">
+            <span class="hero-greeting">Hello, I'm</span>
+          </span>
+          <span class="hero-line reveal-up">
+            <span class="hero-name gradient-text">Muhammad Azhan</span>
+          </span>
+        </h1>
+        <div class="hero-subtitle reveal-up">
+          <span class="typing-text" id="typingText"></span>
+          <span class="typing-cursor">|</span>
+        </div>
+        <p class="hero-description reveal-up">
+          Building Beautiful Digital Experiences — crafting pixel-perfect, high-performance web applications with modern
+          technologies.
+        </p>
+        <div class="hero-cta reveal-up">
+          <a href="#projects" class="btn btn-primary magnetic-btn">
+            <span>View Projects</span>
+            <i class="fas fa-arrow-right"></i>
+          </a>
+          <a href="assets/rasume.pdf" class="btn btn-secondary magnetic-btn">
+            <span>Download Resume</span>
+            <i class="fas fa-download"></i>
+          </a>
+          <a href="#contact" class="btn btn-outline magnetic-btn">
+            <span>Contact Me</span>
+            <i class="fas fa-envelope"></i>
+          </a>
+        </div>
+        <div class="hero-socials reveal-up">
+          <a href="https://github.com/Azhan787" class="social-icon magnetic-btn" aria-label="GitHub"><i
+              class="fab fa-github"></i></a>
+          <a href="https://www.linkedin.com/in/muhammad-azhan-54724537a" class="social-icon magnetic-btn"
+            aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+          <!-- <a href="#" class="social-icon magnetic-btn" aria-label="Facebook"><i class="fab fa-facebook"></i></a> -->
+          <a href="https://www.instagram.com/developer_hub_com/" class="social-icon magnetic-btn"
+            aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+          <!-- <a href="" class="social-icon magnetic-btn" aria-label="whatsapp"><i class="fab fa-whatsapp"></i></a> -->
+        </div>
+      </div>
+      <!-- <div class="scroll-indicator" id="scrollIndicator">
+        <div class="scroll-mouse">
+          <div class="scroll-wheel"></div>
+        </div>
+        <span>Scroll Down</span>
+      </div> -->
+    </section>
+    <!-- ======== ABOUT SECTION ======== -->
+    <section id="about" class="section about-section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag reveal-up"><i class="fas fa-user"></i> About Me</span>
+          <h2 class="section-title reveal-up">Passionate About <span class="gradient-text">Creating</span></h2>
+          <p class="section-subtitle reveal-up">Get to know the developer behind the code</p>
+        </div>
+        <div class="about-grid">
+          <div class="about-image-wrap reveal-left">
+            <div class="about-image-card glass-card">
+              <div class="about-avatar">
+                <div class="avatar-placeholder">
+                  <span class="avatar-initials">MA</span>
+                </div>
+                <div class="avatar-ring"></div>
+                <div class="avatar-status"></div>
+              </div>
+              <div class="about-image-info">
+                <h3>Muhammad Azhan</h3>
+                <p>Full Stack Developer</p>
+                <div class="about-location">
+                  <i class="fas fa-map-marker-alt"></i>
+                  <span>Pakistan</span>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="about-content reveal-right">
+            <div class="about-text glass-card">
+              <p>I'm a passionate <strong>Full Stack Developer</strong> with expertise in building modern, scalable web
+                applications. I specialize in turning complex problems into elegant, user-friendly solutions.</p>
+              <p>With a strong foundation in both frontend and backend technologies, I create seamless digital
+                experiences that not only look beautiful but perform exceptionally. From concept to deployment, I handle
+                the entire development lifecycle.</p>
+              <p>When I'm not coding, you'll find me exploring new technologies, contributing to open-source projects,
+                and sharing knowledge with the developer community.</p>
+            </div>
+            <div class="about-counters">
+              <div class="counter-card glass-card reveal-up">
+                <span class="counter-number" data-target="3">0</span><span class="counter-suffix">+</span>
+                <span class="counter-label">Years Experience</span>
+              </div>
+              <div class="counter-card glass-card reveal-up">
+                <span class="counter-number" data-target="45">0</span><span class="counter-suffix">+</span>
+                <span class="counter-label">Projects Done</span>
+              </div>
+              <div class="counter-card glass-card reveal-up">
+                <span class="counter-number" data-target="30">0</span><span class="counter-suffix">+</span>
+                <span class="counter-label">Technologies</span>
+              </div>
+              <div class="counter-card glass-card reveal-up">
+                <span class="counter-number" data-target="36">0</span><span class="counter-suffix">+</span>
+                <span class="counter-label">Happy Clients</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- ======== SKILLS SECTION ======== -->
+    <section id="skills" class="section skills-section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag reveal-up"><i class="fas fa-code"></i> Skills</span>
+          <h2 class="section-title reveal-up">My <span class="gradient-text">Tech Arsenal</span></h2>
+          <p class="section-subtitle reveal-up">Technologies and tools I work with</p>
+        </div>
+        <div class="skills-filter reveal-up">
+          <button class="filter-btn active" data-filter="all">All</button>
+          <button class="filter-btn" data-filter="frontend">Frontend</button>
+          <button class="filter-btn" data-filter="backend">Backend</button>
+          <button class="filter-btn" data-filter="database">Database</button>
+          <button class="filter-btn" data-filter="cloud">Cloud & DevOps</button>
+          <button class="filter-btn" data-filter="tools">Tools</button>
+        </div>
+        <div class="skills-grid" id="skillsGrid">
+          <!-- Frontend -->
+          <div class="skill-card glass-card reveal-up" data-category="frontend">
+            <div class="skill-icon"><i class="fab fa-react"></i></div>
+            <h3>React</h3>
+            <div class="skill-bar">
+              <div class="skill-bar-fill" data-width="95"></div>
+            </div>
+            <span class="skill-level">Expert</span>
+          </div>
+          <div class="skill-card glass-card reveal-up" data-category="frontend">
+            <div class="skill-icon"><i class="fab fa-js"></i></div>
+            <h3>JavaScript</h3>
+            <div class="skill-bar">
+              <div class="skill-bar-fill" data-width="95"></div>
+            </div>
+            <span class="skill-level">Expert</span>
+          </div>
+          <div class="skill-card glass-card reveal-up" data-category="frontend">
+            <div class="skill-icon"><i class="fab fa-css3-alt"></i></div>
+            <h3>CSS / Tailwind</h3>
+            <div class="skill-bar">
+              <div class="skill-bar-fill" data-width="92"></div>
+            </div>
+            <span class="skill-level">Expert</span>
+          </div>
+          <div class="skill-card glass-card reveal-up" data-category="frontend">
+            <div class="skill-icon"><i class="fab fa-html5"></i></div>
+            <h3>HTML5</h3>
+            <div class="skill-bar">
+              <div class="skill-bar-fill" data-width="98"></div>
+            </div>
+            <span class="skill-level">Expert</span>
+          </div>
+          <div class="skill-card glass-card reveal-up" data-category="frontend">
+            <div class="skill-icon" style="font-size: 1.5rem; font-weight: 700;">TS</div>
+            <h3>TypeScript</h3>
+            <div class="skill-bar">
+              <div class="skill-bar-fill" data-width="90"></div>
+            </div>
+            <span class="skill-level">Advanced</span>
+          </div>
+          <div class="skill-card glass-card reveal-up" data-category="frontend">
+            <div class="skill-icon" style="font-size: 1.2rem; font-weight: 700;">N</div>
+            <h3>Next.js</h3>
+            <div class="skill-bar">
+              <div class="skill-bar-fill" data-width="92"></div>
+            </div>
+            <span class="skill-level">Expert</span>
+          </div>
+          <!-- Backend -->
+          <div class="skill-card glass-card reveal-up" data-category="backend">
+            <div class="skill-icon"><i class="fab fa-node-js"></i></div>
+            <h3>Node.js</h3>
+            <div class="skill-bar">
+              <div class="skill-bar-fill" data-width="90"></div>
+            </div>
+            <span class="skill-level">Advanced</span>
+          </div>
+          <div class="skill-card glass-card reveal-up" data-category="backend">
+            <div class="skill-icon" style="font-size: 1.2rem; font-weight: 700;">Ex</div>
+            <h3>Express.js</h3>
+            <div class="skill-bar">
+              <div class="skill-bar-fill" data-width="88"></div>
+            </div>
+            <span class="skill-level">Advanced</span>
+          </div>
+          <div class="skill-card glass-card reveal-up" data-category="backend">
+            <div class="skill-icon"><i class="fab fa-python"></i></div>
+            <h3>Python</h3>
+            <div class="skill-bar">
+              <div class="skill-bar-fill" data-width="80"></div>
+            </div>
+            <span class="skill-level">Advanced</span>
+          </div>
+          <div class="skill-card glass-card reveal-up" data-category="backend">
+            <div class="skill-icon" style="font-size: 1.2rem; font-weight: 700;">GQL</div>
+            <h3>GraphQL</h3>
+            <div class="skill-bar">
+              <div class="skill-bar-fill" data-width="82"></div>
+            </div>
+            <span class="skill-level">Advanced</span>
+          </div>
+          <!-- Database -->
+          <div class="skill-card glass-card reveal-up" data-category="database">
+            <div class="skill-icon" style="font-size: 1.2rem; font-weight: 700;">MDB</div>
+            <h3>MongoDB</h3>
+            <div class="skill-bar">
+              <div class="skill-bar-fill" data-width="88"></div>
+            </div>
+            <span class="skill-level">Advanced</span>
+          </div>
+          <div class="skill-card glass-card reveal-up" data-category="database">
+            <div class="skill-icon" style="font-size: 1.2rem; font-weight: 700;">PG</div>
+            <h3>PostgreSQL</h3>
+            <div class="skill-bar">
+              <div class="skill-bar-fill" data-width="85"></div>
+            </div>
+            <span class="skill-level">Advanced</span>
+          </div>
+          <div class="skill-card glass-card reveal-up" data-category="database">
+            <div class="skill-icon" style="font-size: 1.2rem; font-weight: 700;">P</div>
+            <h3>Prisma</h3>
+            <div class="skill-bar">
+              <div class="skill-bar-fill" data-width="87"></div>
+            </div>
+            <span class="skill-level">Advanced</span>
+          </div>
+          <div class="skill-card glass-card reveal-up" data-category="database">
+            <div class="skill-icon" style="font-size: 1.2rem; font-weight: 700; color: #d93025;">R</div>
+            <h3>Redis</h3>
+            <div class="skill-bar">
+              <div class="skill-bar-fill" data-width="78"></div>
+            </div>
+            <span class="skill-level">Intermediate</span>
+          </div>
+          <!-- Cloud & DevOps -->
+          <div class="skill-card glass-card reveal-up" data-category="cloud">
+            <div class="skill-icon"><i class="fab fa-aws"></i></div>
+            <h3>AWS</h3>
+            <div class="skill-bar">
+              <div class="skill-bar-fill" data-width="80"></div>
+            </div>
+            <span class="skill-level">Advanced</span>
+          </div>
+          <div class="skill-card glass-card reveal-up" data-category="cloud">
+            <div class="skill-icon"><i class="fab fa-docker"></i></div>
+            <h3>Docker</h3>
+            <div class="skill-bar">
+              <div class="skill-bar-fill" data-width="82"></div>
+            </div>
+            <span class="skill-level">Advanced</span>
+          </div>
+          <div class="skill-card glass-card reveal-up" data-category="cloud">
+            <div class="skill-icon" style="font-size: 1.2rem; font-weight: 700;">🔥</div>
+            <h3>Firebase</h3>
+            <div class="skill-bar">
+              <div class="skill-bar-fill" data-width="85"></div>
+            </div>
+            <span class="skill-level">Advanced</span>
+          </div>
+          <!-- Tools -->
+          <div class="skill-card glass-card reveal-up" data-category="tools">
+            <div class="skill-icon"><i class="fab fa-git-alt"></i></div>
+            <h3>Git / GitHub</h3>
+            <div class="skill-bar">
+              <div class="skill-bar-fill" data-width="92"></div>
+            </div>
+            <span class="skill-level">Expert</span>
+          </div>
+          <div class="skill-card glass-card reveal-up" data-category="tools">
+            <div class="skill-icon"><i class="fab fa-figma"></i></div>
+            <h3>Figma</h3>
+            <div class="skill-bar">
+              <div class="skill-bar-fill" data-width="78"></div>
+            </div>
+            <span class="skill-level">Intermediate</span>
+          </div>
+          <div class="skill-card glass-card reveal-up" data-category="tools">
+            <div class="skill-icon" style="font-size: 1.2rem; font-weight: 700;">VS</div>
+            <h3>VS Code</h3>
+            <div class="skill-bar">
+              <div class="skill-bar-fill" data-width="95"></div>
+            </div>
+            <span class="skill-level">Expert</span>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- ======== PROJECTS SECTION ======== -->
+    <section id="projects" class="section projects-section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag reveal-up"><i class="fas fa-rocket"></i> Projects</span>
+          <h2 class="section-title reveal-up">Featured <span class="gradient-text">Work</span></h2>
+          <p class="section-subtitle reveal-up">Some of my recent projects</p>
+        </div>
+        <div class="projects-filter reveal-up">
+          <button class="filter-btn active" data-filter="all">All</button>
+          <button class="filter-btn" data-filter="fullstack">Full Stack</button>
+          <button class="filter-btn" data-filter="frontend">Frontend</button>
+          <button class="filter-btn" data-filter="backend">Backend</button>
+        </div>
+        <div class="projects-grid">
+          <!-- Project 1 -->
+          <div class="project-card glass-card tilt-card reveal-up" data-category="fullstack">
+            <div class="project-image">
+              <div class="project-image-placeholder"
+                style="background: linear-gradient(135deg, #667eea, rgb(255, 38, 0));">
+                <i class="fas fa-shopping-cart" style="font-size: 3rem; color: rgba(255,255,255,0.3);"><img
+                    src="./images/hack.png" alt=""></i>
+              </div>
+              <div class="project-overlay">
+                <div class="project-links">
+                  <a href="https://azhan787.github.io/hackathon/" class="project-link magnetic-btn"
+                    aria-label="Live Demo"><i class="fas fa-external-link-alt"></i></a>
+                  <a href="https://github.com/azhan787/hackathon" class="project-link magnetic-btn"
+                    aria-label="GitHub"><i class="fab fa-github"></i></a>
+                </div>
+              </div>
+            </div>
+            <div class="project-info">
+              <h3> <i class="fas fa-star"></i> Hackathon-Project <i class="fas fa-star"></i> </h3>
+              <p>HelpHub AI (Demo Project) is a demo full-stack web application developed to demonstrate modern web development concepts and technical skills. The project features a responsive user interface, secure user authentication, API integration, and database connectivity, showcasing the complete workflow of a full-stack application. It was built as a learning project to gain hands-on experience with both front-end and back-end development, focusing on clean design, scalability, and real-world application architecture.
+</p>
+              <div class="project-tech">
+                <span>Next.js</span><span>Node.js</span><span>MongoDB</span><span>JavaScript</span>
+              </div>
+              <div class="project-stats">
+                <span><i class="fas fa-star"></i> 4.9</span>
+                <span><i class="fas fa-users"></i> 2k+ Users</span>
+              </div>
+            </div>
+          </div>
+
+
+          <!-- Project 2 -->
+          <div class="project-card glass-card tilt-card reveal-up" data-category="fullstack">
+            <div class="project-image">
+              <div class="project-image-placeholder" style="background: linear-gradient(135deg, #f093fb, #f5576c);">
+                <i class="fas fa-comments" style="font-size: 3rem; color: rgba(255,255,255,0.3);"><img
+                    src="./images/cal.png" alt=""></i>
+              </div>
+              <div class="project-overlay">
+                <div class="project-links">
+                  <a href="https://azhan787.github.io/Calculator/" class="project-link magnetic-btn"
+                    aria-label="Live Demo"><i class="fas fa-external-link-alt"></i></a>
+                  <a href="https://github.com/azhan787/Calculator" class="project-link magnetic-btn"
+                    aria-label="GitHub"><i class="fab fa-github"></i></a>
+                </div>
+              </div>
+            </div>
+            <div class="project-info">
+              <h3>Advance Calculator</h3>
+              <p>An advanced calculator application with scientific functions, unit conversion, history tracking, and a
+                modern, user-friendly interface.</p>
+              <div class="project-tech">
+                <span>React</span><span>Socket.io</span><span>Express</span><span>WebRTC</span>
+              </div>
+              <div class="project-stats">
+                <span><i class="fas fa-star"></i> 4.8</span>
+                <span><i class="fas fa-users"></i> 5k+ Users</span>
+              </div>
+            </div>
+          </div>
+          <!-- Project 3 -->
+          <div class="project-card glass-card tilt-card reveal-up" data-category="frontend">
+            <div class="project-image">
+              <div class="project-image-placeholder" style="background: linear-gradient(135deg, #4facfe, #00f2fe);">
+                <i class="fas fa-chart-line" style="font-size: 3rem; color: rgba(255,255,255,0.3);"><img
+                    src="./images/restaurant.webp" alt=""></i>
+              </div>
+              <div class="project-overlay">
+                <div class="project-links">
+                  <a href="https://azhan787.github.io/restaurant/" class="project-link magnetic-btn"
+                    aria-label="Live Demo"><i class="fas fa-external-link-alt"></i></a>
+                  <a href="https://github.com/azhan787/restaurant" class="project-link magnetic-btn"
+                    aria-label="GitHub"><i class="fab fa-github"></i></a>
+                </div>
+              </div>
+            </div>
+            <div class="project-info">
+              <h3>Restaurant</h3>
+              <p>A modern restaurant website featuring an interactive menu, online table reservations, food ordering,
+                and a responsive customer experience.</p>
+              <div class="project-tech">
+                <span>React</span><span>D3.js</span><span>Tailwind</span><span>TypeScript</span>
+              </div>
+              <div class="project-stats">
+                <span><i class="fas fa-star"></i> 4.7</span>
+                <span><i class="fas fa-users"></i> 1.5k+ Users</span>
+              </div>
+            </div>
+          </div>
+          <!-- Project 4 -->
+          <div class="project-card glass-card tilt-card reveal-up" data-category="backend">
+            <div class="project-image">
+              <div class="project-image-placeholder" style="background: linear-gradient(135deg, #a18cd1, #fbc2eb);">
+                <i class="fas fa-server" style="font-size: 3rem; color: rgba(255,255,255,0.3);"><img
+                    src="./images/task-manage.jpg" alt=""></i>
+              </div>
+              <div class="project-overlay">
+                <div class="project-links">
+                  <a href="https://azhan787.github.io/Task-manager/" class="project-link magnetic-btn"
+                    aria-label="Live Demo"><i class="fas fa-external-link-alt"></i></a>
+                  <a href="https://github.com/azhan787/Task-manager" class="project-link magnetic-btn"
+                    aria-label="GitHub"><i class="fab fa-github"></i></a>
+                </div>
+              </div>
+            </div>
+            <div class="project-info">
+              <h3>Task Management</h3>
+              <p>A powerful task management system with project organization, task assignment, progress tracking,
+                deadlines, and team collaboration features.</p>
+              <div class="project-tech">
+                <span>Node.js</span><span>Docker</span><span>Redis</span><span>AWS</span>
+              </div>
+              <div class="project-stats">
+                <span><i class="fas fa-star"></i> 4.9</span>
+                <span><i class="fas fa-code-branch"></i> 120+ Stars</span>
+              </div>
+            </div>
+          </div>
+          <!-- Project 5 -->
+          <div class="project-card glass-card tilt-card reveal-up" data-category="fullstack">
+            <div class="project-image">
+              <div class="project-image-placeholder" style="background: linear-gradient(135deg, #43e97b, #38f9d7);">
+                <i class="fas fa-graduation-cap" style="font-size: 3rem; color: rgba(255,255,255,0.3);"><img
+                    src="./images/saas.png" alt=""></i>
+              </div>
+              <div class="project-overlay">
+                <div class="project-links">
+                  <a href="https://azhan787.github.io/landing-page/" class="project-link magnetic-btn"
+                    aria-label="Live Demo"><i class="fas fa-external-link-alt"></i></a>
+                  <a href="https://github.com/azhan787/landing-page" class="project-link magnetic-btn"
+                    aria-label="GitHub"><i class="fab fa-github"></i></a>
+                </div>
+              </div>
+            </div>
+            <div class="project-info">
+              <h3>Landing Page</h3>
+              <p>A modern and responsive landing page designed to showcase products or services with engaging
+                animations, optimized performance, and high conversion potential.</p>
+              <div class="project-tech">
+                <span>Next.js</span><span>PostgreSQL</span><span>Prisma</span><span>AWS S3</span>
+              </div>
+              <div class="project-stats">
+                <span><i class="fas fa-star"></i> 4.8</span>
+                <span><i class="fas fa-users"></i> 3k+ Users</span>
+              </div>
+            </div>
+          </div>
+          <!-- Project 6 -->
+          <div class="project-card glass-card tilt-card reveal-up" data-category="frontend">
+            <div class="project-image">
+              <div class="project-image-placeholder" style="background: linear-gradient(135deg, #fa709a, #fee140);">
+                <i class="fas fa-palette" style="font-size: 3rem; color: rgba(255,255,255,0.3);"><img
+                    src="./images/client.jpg" alt=""></i>
+              </div>
+              <div class="project-overlay">
+                <div class="project-links">
+                  <a href="https://azhan787.github.io/client-project-manager/" class="project-link magnetic-btn"
+                    aria-label="Live Demo"><i class="fas fa-external-link-alt"></i></a>
+                  <a href="https://github.com/azhan787/client-project-manager" class="project-link magnetic-btn"
+                    aria-label="GitHub"><i class="fab fa-github"></i></a>
+                </div>
+              </div>
+            </div>
+            <div class="project-info">
+              <h3>Client Project Management</h3>
+              <p>A comprehensive project management solution for clients to track and manage their development projects
+                with real-time updates and seamless collaboration features.</p>
+              <div class="project-tech">
+                <span>React</span><span>Three.js</span><span>GSAP</span><span>Tailwind</span>
+              </div>
+              <div class="project-stats">
+                <span><i class="fas fa-star"></i> 5.0</span>
+                <span><i class="fas fa-download"></i> 500+ Downloads</span>
+              </div>
+            </div>
+          </div>
+
+          <section height="100%" width="100%" class="projects-grid" id="projectsGrid">
+            <div class="project-card glass-card tilt-card reveal-up" data-category="fullstack">
+              <div class="project-image">
+                <i class="fas fa-shopping-car" style="font-size: 3rem; color: rgba(255,255,255,0.3);"><img src="./images/ecom.jpg" alt=""></i>
+                <div class="project-image-placeholder"
+                  style="background: linear-gradient(135deg, #667eea, rgb(255, 38, 0));" height="200px" width="100%">
+                </div>
+                <div class="project-overlay">
+                  <div class="project-links">
+                    <a href="https://azhan787.github.io/E-commerce-Dashboard/" class="project-link magnetic-btn"
+                      aria-label="Live Demo"><i class="fas fa-external-link-alt"></i></a>
+                    <a href="https://github.com/azhan787/E-commerce-Dashboard" class="project-link magnetic-btn"
+                      aria-label="GitHub"><i class="fab fa-github"></i></a>
+                  </div>
+                </div>
+              </div>
+              <div class="project-info">
+                <h3>E-commerce Dashboard</h3>
+                <p>A full-featured e-commerce platform with real-time inventory management, secure payment processing,
+                order tracking, and an advanced admin dashboard.</p>
+                <div class="project-tech">
+                  <span>Next.js</span><span>Node.js</span><span>MongoDB</span><span>JavaScript</span>
+                </div>
+                <div class="project-stats">
+                  <span><i class="fas fa-star"></i> 4.9</span>
+                  <span><i class="fas fa-users"></i> 2k+ Users</span>
+                </div>
+              </div>
+            </div>
+          </section>
+
+        </div>
+      </div>
+    </section>
+    <!-- ======== EXPERIENCE SECTION ======== -->
+    <section id="experience" class="section experience-section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag reveal-up"><i class="fas fa-briefcase"></i> Experience</span>
+          <h2 class="section-title reveal-up">Work <span class="gradient-text">Journey</span></h2>
+          <p class="section-subtitle reveal-up">My professional timeline</p>
+        </div>
+        <div class="timeline">
+          <div class="timeline-line"></div>
+          <!-- Timeline Item 1 -->
+          <div class="timeline-item reveal-left">
+            <div class="timeline-dot">
+              <div class="dot-ring"></div>
+            </div>
+            <div class="timeline-card glass-card">
+              <div class="timeline-date">2025 — Present</div>
+              <h3>Full Stack Developer</h3>
+              <p class="timeline-company"><i class="fas fa-building"></i> Tech Solutions Inc.</p>
+              <p>Leading development of enterprise-scale applications, mentoring junior developers, and architecting
+                scalable microservices infrastructure.</p>
+              <div class="timeline-tech">
+                <span>Next.js</span><span>Node.js</span><span>AWS</span><span>Docker</span><span>PostgreSQL</span>
+              </div>
+            </div>
+          </div>
+          <!-- Timeline Item 2 -->
+          <div class="timeline-item reveal-right">
+            <div class="timeline-dot">
+              <div class="dot-ring"></div>
+            </div>
+            <div class="timeline-card glass-card">
+              <div class="timeline-date">2025 — 2025</div>
+              <h3>Full Stack Developer</h3>
+              <p class="timeline-company"><i class="fas fa-building"></i> Digital Agency</p>
+              <p>Developed full-stack web applications for diverse clients, implemented CI/CD pipelines, and optimized
+                application performance by 40%.</p>
+              <div class="timeline-tech">
+                <span>React</span><span>Express</span><span>MongoDB</span><span>Firebase</span>
+              </div>
+            </div>
+          </div>
+          <!-- Timeline Item 3 -->
+          <div class="timeline-item reveal-left">
+            <div class="timeline-dot">
+              <div class="dot-ring"></div>
+            </div>
+            <div class="timeline-card glass-card">
+              <div class="timeline-date">2024 — 2024</div>
+              <h3>Frontend Developer</h3>
+              <p class="timeline-company"><i class="fas fa-building"></i> Startup Hub</p>
+              <p>Built responsive web interfaces, created reusable component libraries, and improved site accessibility
+                to WCAG 2.1 standards.</p>
+              <div class="timeline-tech">
+                <span>React</span><span>TypeScript</span><span>Tailwind CSS</span><span>Redux</span>
+              </div>
+            </div>
+          </div>
+          <!-- Timeline Item 4 -->
+          <div class="timeline-item reveal-right">
+            <div class="timeline-dot">
+              <div class="dot-ring"></div>
+            </div>
+            <div class="timeline-card glass-card">
+              <div class="timeline-date">2023 — 2024</div>
+              <h3>Junior Web Developer</h3>
+              <p class="timeline-company"><i class="fas fa-building"></i> WebCraft Studios</p>
+              <p>Started professional journey building websites with modern frameworks. Learned best practices in
+                version control and agile methodology.</p>
+              <div class="timeline-tech">
+                <span>HTML</span><span>CSS</span><span>JavaScript</span><span>PHP</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- ======== SERVICES SECTION ======== -->
+    <section id="services" class="section services-section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag reveal-up"><i class="fas fa-cogs"></i> Services</span>
+          <h2 class="section-title reveal-up">What I <span class="gradient-text">Offer</span></h2>
+          <p class="section-subtitle reveal-up">Premium development services</p>
+        </div>
+        <div class="services-grid">
+          <div class="service-card glass-card reveal-up">
+            <div class="service-icon"><i class="fas fa-laptop-code"></i></div>
+            <h3>Frontend Development</h3>
+            <p>Pixel-perfect, responsive UIs using React, Next.js, and modern CSS frameworks with smooth animations.</p>
+            <div class="service-glow"></div>
+          </div>
+          <div class="service-card glass-card reveal-up">
+            <div class="service-icon"><i class="fas fa-server"></i></div>
+            <h3>Backend Development</h3>
+            <p>Scalable server-side applications with Node.js, Express, and robust API architectures.</p>
+            <div class="service-glow"></div>
+          </div>
+          <div class="service-card glass-card reveal-up">
+            <div class="service-icon"><i class="fas fa-plug"></i></div>
+            <h3>API Development</h3>
+            <p>RESTful and GraphQL APIs with authentication, rate limiting, documentation, and versioning.</p>
+            <div class="service-glow"></div>
+          </div>
+          <div class="service-card glass-card reveal-up">
+            <div class="service-icon"><i class="fas fa-database"></i></div>
+            <h3>Database Design</h3>
+            <p>Efficient database architectures with MongoDB, PostgreSQL, Redis, and Prisma ORM.</p>
+            <div class="service-glow"></div>
+          </div>
+          <div class="service-card glass-card reveal-up">
+            <div class="service-icon"><i class="fas fa-chart-bar"></i></div>
+            <h3>Admin Dashboards</h3>
+            <p>Feature-rich admin panels with data visualization, analytics, role management, and reporting.</p>
+            <div class="service-glow"></div>
+          </div>
+          <div class="service-card glass-card reveal-up">
+            <div class="service-icon"><i class="fas fa-globe"></i></div>
+            <h3>Web Applications</h3>
+            <p>Full-stack web apps from concept to deployment with modern architecture and best practices.</p>
+            <div class="service-glow"></div>
+          </div>
+          <div class="service-card glass-card reveal-up">
+            <div class="service-icon"><i class="fas fa-paint-brush"></i></div>
+            <h3>UI Implementation</h3>
+            <p>Converting Figma/XD designs into pixel-perfect, responsive, accessible web interfaces.</p>
+            <div class="service-glow"></div>
+          </div>
+          <div class="service-card glass-card reveal-up">
+            <div class="service-icon"><i class="fas fa-bolt"></i></div>
+            <h3>Performance Optimization</h3>
+            <p>Speed optimization, lazy loading, code splitting, caching strategies, and Core Web Vitals improvements.
+            </p>
+            <div class="service-glow"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- ======== TESTIMONIALS SECTION ======== -->
+    <section id="testimonials" class="section testimonials-section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag reveal-up"><i class="fas fa-quote-left"></i> Testimonials</span>
+          <h2 class="section-title reveal-up">Client <span class="gradient-text">Reviews</span></h2>
+          <p class="section-subtitle reveal-up">What people say about my work</p>
+        </div>
+        <div class="testimonials-carousel reveal-up" id="testimonialsCarousel">
+          <div class="testimonial-track" id="testimonialTrack">
+            <div class="testimonial-card glass-card">
+              <div class="testimonial-stars">
+                <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                  class="fas fa-star"></i><i class="fas fa-star"></i>
+              </div>
+              <p>"Muhammad Azhan delivered exceptional work on our e-commerce platform. His attention to detail and
+                technical expertise exceeded our expectations. Highly recommended!"</p>
+              <div class="testimonial-author">
+                <div class="author-avatar"><span>SK</span></div>
+                <div class="author-info">
+                  <h4>Sarah Khan</h4>
+                  <span>CEO, TechStartup</span>
+                </div>
+              </div>
+            </div>
+            <div class="testimonial-card glass-card">
+              <div class="testimonial-stars">
+                <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                  class="fas fa-star"></i><i class="fas fa-star"></i>
+              </div>
+              <p>"Working with Azhan was a great experience. He turned our complex requirements into an elegant,
+                user-friendly application. The performance improvements were remarkable."</p>
+              <div class="testimonial-author">
+                <div class="author-avatar"><span>AR</span></div>
+                <div class="author-info">
+                  <h4>Ahmed Raza</h4>
+                  <span>CTO, Digital Agency</span>
+                </div>
+              </div>
+            </div>
+            <div class="testimonial-card glass-card">
+              <div class="testimonial-stars">
+                <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                  class="fas fa-star"></i><i class="fas fa-star"></i>
+              </div>
+              <p>"Outstanding developer! The dashboard he built for us is beautiful and incredibly fast. His code
+                quality is top-notch and well-documented. A true professional."</p>
+              <div class="testimonial-author">
+                <div class="author-avatar"><span>MJ</span></div>
+                <div class="author-info">
+                  <h4>Maria Johnson</h4>
+                  <span>Product Manager, FinTech Co.</span>
+                </div>
+              </div>
+            </div>
+            <div class="testimonial-card glass-card">
+              <div class="testimonial-stars">
+                <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                  class="fas fa-star"></i><i class="fas fa-star"></i>
+              </div>
+              <p>"Azhan's expertise in full-stack development is impressive. He delivered our project ahead of schedule
+                with excellent quality. We'll definitely work with him again."</p>
+              <div class="testimonial-author">
+                <div class="author-avatar"><span>MI</span></div>
+                <div class="author-info">
+                  <h4>Mudassir Iqbal</h4>
+                  <span>Founder, SaaS Platform</span>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="carousel-controls">
+            <button class="carousel-btn carousel-prev magnetic-btn" id="carouselPrev" aria-label="Previous"><i
+                class="fas fa-arrow-left"></i></button>
+            <div class="carousel-dots" id="carouselDots"></div>
+            <button class="carousel-btn carousel-next magnetic-btn" id="carouselNext" aria-label="Next"><i
+                class="fas fa-arrow-right"></i></button>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- ======== STATISTICS SECTION ======== -->
+    <section id="statistics" class="section statistics-section">
+      <div class="container">
+        <div class="stats-grid">
+          <div class="stat-card glass-card reveal-up">
+            <div class="stat-icon"><i class="fas fa-project-diagram"></i></div>
+            <span class="stat-number" data-target="45">0</span><span class="stat-suffix">+</span>
+            <span class="stat-label">Projects Completed</span>
+          </div>
+          <div class="stat-card glass-card reveal-up">
+            <div class="stat-icon"><i class="fas fa-users"></i></div>
+            <span class="stat-number" data-target="36">0</span><span class="stat-suffix">+</span>
+            <span class="stat-label">Happy Clients</span>
+          </div>
+          <div class="stat-card glass-card reveal-up">
+            <div class="stat-icon"><i class="fas fa-calendar-alt"></i></div>
+            <span class="stat-number" data-target="3">0</span><span class="stat-suffix">+</span>
+            <span class="stat-label">Years Experience</span>
+          </div>
+          <div class="stat-card glass-card reveal-up">
+            <div class="stat-icon"><i class="fas fa-microchip"></i></div>
+            <span class="stat-number" data-target="30">0</span><span class="stat-suffix">+</span>
+            <span class="stat-label">Technologies</span>
+          </div>
+          <div class="stat-card glass-card reveal-up">
+            <div class="stat-icon"><i class="fas fa-code-commit"></i></div>
+            <span class="stat-number" data-target="5000">0</span><span class="stat-suffix">+</span>
+            <span class="stat-label">Git Commits</span>
+          </div>
+          <div class="stat-card glass-card reveal-up">
+            <div class="stat-icon"><i class="fas fa-mug-hot"></i></div>
+            <span class="stat-number" data-target="3000">0</span><span class="stat-suffix">+</span>
+            <span class="stat-label">Coffee Cups ☕</span>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- ======== TECH STACK ORBIT SECTION ======== -->
+    <section id="techstack" class="section techstack-section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag reveal-up"><i class="fas fa-layer-group"></i> Tech Stack</span>
+          <h2 class="section-title reveal-up">Technology <span class="gradient-text">Universe</span></h2>
+          <p class="section-subtitle reveal-up">Technologies orbiting my development workflow</p>
+        </div>
+        <div class="orbit-container reveal-up" id="orbitContainer">
+          <div class="orbit-center">
+            <span>MA</span>
+          </div>
+          <div class="orbit orbit-1">
+            <div class="orbit-item" style="--angle: 0deg;"><i class="fab fa-react"></i><span>React</span></div>
+            <div class="orbit-item" style="--angle: 90deg;"><i class="fab fa-node-js"></i><span>Node.js</span></div>
+            <div class="orbit-item" style="--angle: 180deg;"><i class="fab fa-js"></i><span>JavaScript</span></div>
+            <div class="orbit-item" style="--angle: 270deg;" data-label="TS">TS<span>TypeScript</span></div>
+          </div>
+          <div class="orbit orbit-2">
+            <div class="orbit-item" style="--angle: 45deg;" data-label="N">N<span>Next.js</span></div>
+            <div class="orbit-item" style="--angle: 135deg;"><i class="fab fa-docker"></i><span>Docker</span></div>
+            <div class="orbit-item" style="--angle: 225deg;"><i class="fab fa-aws"></i><span>AWS</span></div>
+            <div class="orbit-item" style="--angle: 315deg;" data-label="MDB">M<span>MongoDB</span></div>
+          </div>
+          <div class="orbit orbit-3">
+            <div class="orbit-item" style="--angle: 30deg;" data-label="PG">PG<span>PostgreSQL</span></div>
+            <div class="orbit-item" style="--angle: 90deg;" data-label="P">P<span>Prisma</span></div>
+            <div class="orbit-item" style="--angle: 150deg;" data-label="TW">TW<span>Tailwind</span></div>
+            <div class="orbit-item" style="--angle: 210deg;" data-label="Ex">Ex<span>Express</span></div>
+            <div class="orbit-item" style="--angle: 270deg;" data-label="🔥">🔥<span>Firebase</span></div>
+            <div class="orbit-item" style="--angle: 330deg;" data-label="R">R<span>Redis</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- ======== ACHIEVEMENTS SECTION ======== -->
+    <section id="achievements" class="section achievements-section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag reveal-up"><i class="fas fa-trophy"></i> Achievements</span>
+          <h2 class="section-title reveal-up">Awards & <span class="gradient-text">Certifications</span></h2>
+          <p class="section-subtitle reveal-up">Recognitions along the way</p>
+        </div>
+        <div class="achievements-grid">
+          <div class="achievement-card glass-card reveal-up">
+            <div class="achievement-icon"><i class="fas fa-certificate"></i></div>
+            <h3>AWS Certified Developer</h3>
+            <p>Amazon Web Services — Associate Level</p>
+            <span class="achievement-year">2024</span>
+          </div>
+          <div class="achievement-card glass-card reveal-up">
+            <div class="achievement-icon"><i class="fas fa-award"></i></div>
+            <h3>Best Web Application</h3>
+            <p>National Dev Hackathon — First Place</p>
+            <span class="achievement-year">2025</span>
+          </div>
+          <div class="achievement-card glass-card reveal-up">
+            <div class="achievement-icon"><i class="fas fa-medal"></i></div>
+            <h3>Meta Frontend Certificate</h3>
+            <p>Meta Professional Certificate Program</p>
+            <span class="achievement-year">2023</span>
+          </div>
+          <div class="achievement-card glass-card reveal-up">
+            <div class="achievement-icon"><i class="fas fa-star"></i></div>
+            <h3>Top Rated Developer</h3>
+            <p>Upwork Platform — Top Rated Plus Badge</p>
+            <span class="achievement-year">2024</span>
+          </div>
+          <div class="achievement-card glass-card reveal-up">
+            <div class="achievement-icon"><i class="fas fa-trophy"></i></div>
+            <h3>Open Source Contributor</h3>
+            <p>45+ contributions to popular open-source projects</p>
+            <span class="achievement-year">2023 - Present</span>
+          </div>
+          <div class="achievement-card glass-card reveal-up">
+            <div class="achievement-icon"><i class="fas fa-graduation-cap"></i></div>
+            <h3>CS Degree — Honors</h3>
+            <p>Bachelor of Computer Science with Distinction</p>
+            <span class="achievement-year">2024</span>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- ======== CONTACT SECTION ======== -->
+    <section id="contact" class="section contact-section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag reveal-up"><i class="fas fa-paper-plane"></i> Contact</span>
+          <h2 class="section-title reveal-up">Let's <span class="gradient-text">Connect</span></h2>
+          <p class="section-subtitle reveal-up">Have a project in mind? Let's build something amazing together.</p>
+        </div>
+        <div class="contact-grid">
+          <div class="contact-info reveal-left">
+            <div class="contact-card glass-card">
+              <div class="contact-item">
+                <div class="contact-icon"><i class="fas fa-envelope"></i></div>
+                <div>
+                  <h4>Email</h4>
+                  <a href="mailto:azhan@example.com">azhanmughal4444@gmail.com</a>
+                </div>
+              </div>
+              <div class="contact-item">
+                <div class="contact-icon"><i class="fas fa-phone"></i></div>
+                <div>
+                  <h4>Phone</h4>
+                  <a href="tel:+923701366877">+923701366877</a>
+                </div>
+              </div>
+              <div class="contact-item">
+                <div class="contact-icon"><i class="fas fa-map-marker-alt"></i></div>
+                <div>
+                  <h4>Location</h4>
+                  <span>Pakistan</span>
+                </div>
+              </div>
+            </div>
+            <div class="contact-socials">
+              <a href="https://github.com/Azhan787" class="contact-social magnetic-btn" aria-label="GitHub"><i
+                  class="fab fa-github"></i></a>
+              <a href="www.linkedin.com/in/muhammad-azhan-54724537a" class="contact-social magnetic-btn"
+                aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+              <a href="https://www.instagram.com/developer_hub_com/" class="contact-social magnetic-btn"
+                aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+              <!-- <a href="" class="contact-social magnetic-btn" aria-label="Twitter"><i class="fab fa-x-twitter"></i></a> -->
+            </div>
+          </div>
+          <div class="contact-form-wrap reveal-right">
+            <form class="contact-form glass-card" id="contactForm">
+              <div class="form-group">
+                <input type="text" id="formName" name="name" required autocomplete="name" />
+                <label for="formName">Your Name</label>
+                <span class="form-line"></span>
+              </div>
+              <div class="form-group">
+                <input type="email" id="formEmail" name="email" required autocomplete="email" />
+                <label for="formEmail">Your Email</label>
+                <span class="form-line"></span>
+              </div>
+              <div class="form-group">
+                <input type="text" id="formSubject" name="subject" required />
+                <label for="formSubject">Subject</label>
+                <span class="form-line"></span>
+              </div>
+              <div class="form-group">
+                <textarea id="formMessage" name="message" rows="5" required></textarea>
+                <label for="formMessage">Your Message</label>
+                <span class="form-line"></span>
+              </div>
+              <button type="submit" class="btn btn-primary magnetic-btn form-submit-btn">
+                <span>Send Message</span>
+                <i class="fas fa-paper-plane"></i>
+              </button>
+              <div class="form-success" id="formSuccess">
+                <div class="success-icon"><i class="fas fa-check-circle"></i></div>
+                <h3>Message Sent!</h3>
+                <p>Thank you for reaching out. I'll get back to you soon!</p>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="#hero" class="footer-logo magnetic-btn">
+            <span>MUHAMMAD<span class="logo-accent">AZHAN</span></span>
+          </a>
+          <p>Full Stack Developer building beautiful digital experiences with modern technologies.</p>
+        </div>
+        <div class="footer-links">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="#about">About</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <h4>Services</h4>
+          <ul>
+            <li><a href="#services">Frontend Dev</a></li>
+            <li><a href="#services">Backend Dev</a></li>
+            <li><a href="#services">API Development</a></li>
+            <li><a href="#services">UI Design</a></li>
+          </ul>
+        </div>
+        <div class="footer-social">
+          <h4>Follow Me</h4>
+          <div class="footer-social-links">
+            <a href="https://github.com/Azhan787" class="magnetic-btn" aria-label="GitHub"><i
+                class="fab fa-github"></i></a>
+            <a href="https://www.linkedin.com/in/muhammad-azhan-54724537a" class="magnetic-btn" aria-label="LinkedIn"><i
+                class="fab fa-linkedin-in"></i></a>
+            <!-- <a href="#" class="magnetic-btn" aria-label="Twitter"><i class="fab fa-x-twitter"></i></a> -->
+            <a href="https://www.instagram.com/developer_hub_com/" class="magnetic-btn" aria-label="Instagram"><i
+                class="fab fa-instagram"></i></a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 Muhammad Azhan. All rights reserved. Built with <i class="fas fa-heart"
+            style="color: #f43f5e;"></i></p>
+      </div>
+    </div>
+  </footer>
+  <!-- ============ BACK TO TOP ============ -->
+  <button class="back-to-top magnetic-btn" id="backToTop" aria-label="Back to top">
+    <i class="fas fa-arrow-up"></i>
+  </button>
+  <!-- ============ COMMAND PALETTE ============ -->
+  <div class="command-palette-overlay" id="commandPaletteOverlay"></div>
+  <div class="command-palette glass-card" id="commandPalette">
+    <div class="command-input-wrap">
+      <i class="fas fa-search"></i>
+      <input type="text" id="   commandInput" placeholder="Type a command or search..." autocomplete="off" />
+      <kbd>ESC</kbd>
+    </div>
+    <div class="command-list" id="commandList">
+      <div class="command-item" data-action="hero"><i class="fas fa-home"></i><span>Go to Home</span><kbd>H</kbd></div>
+      <div class="command-item" data-action="about"><i class="fas fa-user"></i><span>Go to About</span><kbd>A</kbd>
+      </div>
+      <div class="command-item" data-action="skills"><i class="fas fa-code"></i><span>Go to Skills</span><kbd>S</kbd>
+      </div>
+      <div class="command-item" data-action="projects"><i class="fas fa-rocket"></i><span>Go to
+          Projects</span><kbd>P</kbd></div>
+      <div class="command-item" data-action="contact"><i class="fas fa-envelope"></i><span>Go to
+          Contact</span><kbd>C</kbd></div>
+      <div class="command-item" data-action="theme"><i class="fas fa-moon"></i><span>Toggle Theme</span><kbd>T</kbd>
+      </div>
+      <div class="command-item" data-action="top"><i class="fas fa-arrow-up"></i><span>Back to Top</span><kbd>↑</kbd>
+      </div>
+    </div>
+  </div>
+  <script src="js/app.js"></script>
+</body>
+
+</html>
